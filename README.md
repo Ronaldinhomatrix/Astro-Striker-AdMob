@@ -1,1 +1,1 @@
-Repositório público de Nivora para o arquivo app-ads.txt
+Repositório público de Nivora para políticas de privacidade e arquivos app-ads.txt
